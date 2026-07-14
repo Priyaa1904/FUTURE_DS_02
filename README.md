@@ -52,7 +52,7 @@ The project combines **Python-based Exploratory Data Analysis (EDA)** with an in
 
 # 📈 Dashboard Preview
 
-![Dashboard Preview](dashbaord/dashboard_task2.png)
+![Dashboard Preview](dashboard/dashboard_task2.png)
 
 ---
 
